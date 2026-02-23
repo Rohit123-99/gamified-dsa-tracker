@@ -1,37 +1,51 @@
-# Gamified DSA Tracker
+# ⚔️ DevQuest Arena
 
-Gamified DSA Tracker is a backend-focused application built using Spring Boot that helps users track their Data Structures and Algorithms practice in a fun and structured way. The system rewards users with XP for solving problems, maintains daily streaks, and provides insightful progress statistics.
+DevQuest Arena is a premium, gamified platform for tracking and mastering Data Structures and Algorithms (DSA). Earn XP, level up, and conquer the leaderboard in a futuristic arena designed for code warriors.
 
-## 🚀 Key Features
-- Log solved DSA problems with difficulty levels
-- XP-based progression system (Easy / Medium / Hard)
-- Daily streak tracking logic
-- User progress and statistics APIs
-- Difficulty-wise problem analysis
-- Clean layered architecture (Controller, Service, Repository)
+## 🚀 Features
+
+- **Dual-Role System**:
+  - **Admins**: Create challenges with custom XP, difficulty, and valid answers.
+  - **Users**: Browse challenges, submit answers for verification, and climb the ranks.
+- **Real-time Gamification**:
+  - **XP Farming**: Repeatedly solve challenges to accumulate XP.
+  - **Linear Leveling**: Achieve a new level for every 100 XP gained.
+  - **Arena Ranks**: A global leaderboard showcasing the top users in real-time.
+- **Premium UI/UX**:
+  - Futuristic dark-themed Single Page Application (SPA).
+  - Glassmorphism effects and smooth animations.
+  - Persistent login sessions using browser storage.
 
 ## 🛠️ Tech Stack
-- Java 17  
-- Spring Boot  
-- Spring Data JPA  
-- H2 / MySQL  
-- Lombok  
-- Swagger (OpenAPI)
 
-## 📌 Learning Objectives
-- Build RESTful APIs using Spring Boot
-- Implement business logic with transactional consistency
-- Design relational data models using JPA
-- Apply real-world backend patterns such as DTOs and exception handling
-- Strengthen problem-solving discipline through gamification
+- **Backend**: Spring Boot 3.x, Spring Data JPA, H2 Database (In-Memory).
+- **Frontend**: Vanilla HTML5, CSS3 (Glassmorphism), JavaScript (ES6+).
+- **API**: RESTful architecture with OpenAPI/Swagger integration.
 
-## 🔮 Future Enhancements
-- JWT-based authentication and authorization
-- Leaderboards and rankings
-- Frontend integration using React
-- AI-based problem recommendations
+## 🚦 Getting Started (Local Setup)
 
----
+### Prerequisites
+- **Java 17** or higher installed.
+- **Maven** (or use your IDE's Maven integration).
 
-This project is designed to demonstrate backend development skills while reinforcing consistent DSA practice through gamification.
+### Steps to Run
+1.  **Clone the project** and open it in your favorite IDE (IntelliJ, VS Code, or Eclipse).
+2.  **Run the application**:
+    - Locate `com.dsatracker.DsaTrackerApplication.java` and click **Run**.
+    - Alternatively, using the terminal in the root directory:
+      ```powershell
+      mvn spring-boot:run
+      ```
+3.  **Access the Arena**:
+    - Open your browser and go to: `http://localhost:8080/`
 
+### 🔑 Credentials Guide
+- The Arena uses an auto-registration system.
+- To access **Admin** features, switch to the "Sign Up" tab, choose a username, and select **Join as Admin**.
+- Regular users follow the same process but select **Join as User**.
+
+## 📊 Database Console
+You can view the raw in-memory data via the H2 Console:
+- **URL**: `http://localhost:8080/h2-console`
+- **JDBC URL**: `jdbc:h2:mem:dsadb`
+- **User/Password**: `sa` / (no password)
